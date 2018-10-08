@@ -1,1 +1,2 @@
 - User must be able to create an account
+- User must be able to login to their account
