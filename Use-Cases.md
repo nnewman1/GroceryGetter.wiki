@@ -3,3 +3,4 @@
 - User should see all shopping lists
 - User should see shopping list total
 - User should add selected items to list
+- User has ability to delete lists and items
