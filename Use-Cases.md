@@ -2,3 +2,4 @@
 - User must be able to login to their account
 - User should see all shopping lists
 - User should see shopping list total
+- User should add selected items to list
