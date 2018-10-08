@@ -1,1 +1,1 @@
-* User should be able to login to their account
+* User should be able to delete items
